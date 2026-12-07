@@ -23,9 +23,9 @@ The version part of the tags follows [Baikal](http://sabre.io/baikal/)'s own rel
 
 The following tags support multiple architectures: `amd64`, `arm32v7` and `arm64v8`.
 
-- [`0.13.0`, `0.13.0-nginx`](nginx.dockerfile) — future rebuilds add e.g. `0.13.0-r1`
+- [`0.13.1`, `0.13.1-nginx`](nginx.dockerfile) — future rebuilds add e.g. `0.13.1-r1`
 
-To re-build an image without a Baikal version change, bump the base images/scripts on `main` and publish a release tagged `<V>-r<N>`, e.g.: `gh release create 0.13.0-r1 --target main --title "Baikal 0.13.0 — image rebuild 1" --notes "Base image refresh; no Baikal change; upgrade wizard not required."`
+To re-build an image without a Baikal version change, bump the base images/scripts on `main` and publish a release tagged `<V>-r<N>`, e.g.: `gh release create 0.13.1-r1 --target main --title "Baikal 0.13.1 — image rebuild 1" --notes "Base image refresh; no Baikal change; upgrade wizard not required."`
 
 ## Quick reference
 
