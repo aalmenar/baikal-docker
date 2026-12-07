@@ -4,7 +4,7 @@ FROM alpine AS builder
 # Single source of truth for the Baikal version this image builds. CI asserts that this
 # default matches the release tag (build-job.yaml) and overrides it with --build-arg.
 # Do not reformat the ARG line: CI greps for it verbatim.
-ARG BAIKAL_VERSION=0.13.0
+ARG BAIKAL_VERSION=0.13.1
 
 ADD https://github.com/sabre-io/Baikal/releases/download/${BAIKAL_VERSION}/baikal-${BAIKAL_VERSION}.zip .
 RUN apk add unzip && unzip -q baikal-${BAIKAL_VERSION}.zip
