@@ -1,6 +1,5 @@
 # Docker Compose file for a Baikal server with PostgreSQL 18
 
-version: "2"
 services:
   baikal:
     image: ghcr.io/aalmenar/baikal:nginx

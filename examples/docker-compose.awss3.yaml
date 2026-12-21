@@ -1,5 +1,3 @@
-version: "2"
-
 services:
   baikal:
     image: ghcr.io/aalmenar/baikal:nginx
